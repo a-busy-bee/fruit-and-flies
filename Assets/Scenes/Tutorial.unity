@@ -2001,6 +2001,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 2.407
       objectReference: {fileID: 0}
+    - target: {fileID: 2202933872883860460, guid: 56d5b6c12af590048b1c0c2c42e4c753, type: 3}
+      propertyPath: m_Navigation.m_Mode
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 3327988840934134068, guid: 56d5b6c12af590048b1c0c2c42e4c753, type: 3}
       propertyPath: m_Name
       value: Cup
@@ -3789,31 +3793,35 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8834169490758287948, guid: 9bb84e68d86b9b445974b80f8a448191, type: 3}
       propertyPath: m_LocalScale.x
-      value: 0.9236537
+      value: 1.0950838
       objectReference: {fileID: 0}
     - target: {fileID: 8834169490758287948, guid: 9bb84e68d86b9b445974b80f8a448191, type: 3}
       propertyPath: m_LocalScale.y
-      value: 0.910713
+      value: 1.0797414
+      objectReference: {fileID: 0}
+    - target: {fileID: 8834169490758287948, guid: 9bb84e68d86b9b445974b80f8a448191, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 1.1856
       objectReference: {fileID: 0}
     - target: {fileID: 8834169490758287948, guid: 9bb84e68d86b9b445974b80f8a448191, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -0.78
+      value: -0.38
       objectReference: {fileID: 0}
     - target: {fileID: 8834169490758287948, guid: 9bb84e68d86b9b445974b80f8a448191, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -1.68
+      value: -1.67
       objectReference: {fileID: 0}
     - target: {fileID: 8834169490758287948, guid: 9bb84e68d86b9b445974b80f8a448191, type: 3}
       propertyPath: m_LocalRotation.w
-      value: 0.9978899
+      value: 0.9999972
       objectReference: {fileID: 0}
     - target: {fileID: 8834169490758287948, guid: 9bb84e68d86b9b445974b80f8a448191, type: 3}
       propertyPath: m_LocalRotation.z
-      value: 0.06493004
+      value: -0.0023764402
       objectReference: {fileID: 0}
     - target: {fileID: 8834169490758287948, guid: 9bb84e68d86b9b445974b80f8a448191, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
-      value: 7.446
+      value: -0.272
       objectReference: {fileID: 0}
     - target: {fileID: 8858775296837436798, guid: 9bb84e68d86b9b445974b80f8a448191, type: 3}
       propertyPath: m_RootBone
@@ -3890,7 +3898,7 @@ PrefabInstance:
     - target: {fileID: 9071183602869645343, guid: 9bb84e68d86b9b445974b80f8a448191, type: 3}
       propertyPath: m_Sprite
       value: 
-      objectReference: {fileID: 1659497714, guid: b4213fc49763be143bf4fe7b06f2a236, type: 3}
+      objectReference: {fileID: -4152232645653616291, guid: 3bc1642b3e5164b84a94297ba2949687, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects:
     - {fileID: 7235456347522219292, guid: 9bb84e68d86b9b445974b80f8a448191, type: 3}
@@ -10850,6 +10858,10 @@ PrefabInstance:
     - target: {fileID: 4670914425371394494, guid: f1dee146050d4544c8dff234e0761f03, type: 3}
       propertyPath: m_Layer
       value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 4834861296443445483, guid: f1dee146050d4544c8dff234e0761f03, type: 3}
+      propertyPath: m_Navigation.m_Mode
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 6065855684442856446, guid: f1dee146050d4544c8dff234e0761f03, type: 3}
       propertyPath: m_Layer
@@ -22306,7 +22318,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Button
   m_Navigation:
-    m_Mode: 3
+    m_Mode: 0
     m_WrapAround: 0
     m_SelectOnUp: {fileID: 0}
     m_SelectOnDown: {fileID: 0}
@@ -49465,7 +49477,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Button
   m_Navigation:
-    m_Mode: 3
+    m_Mode: 0
     m_WrapAround: 0
     m_SelectOnUp: {fileID: 0}
     m_SelectOnDown: {fileID: 0}

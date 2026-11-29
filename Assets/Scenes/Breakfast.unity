@@ -259,16 +259,15 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!4 &30516139
-Transform:
+--- !u!224 &30516139
+RectTransform:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 30516138}
-  serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -960, y: -509.78302, z: 0}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1.1566265, y: 1.1566265, z: 1.1566265}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -277,6 +276,11 @@ Transform:
   - {fileID: 100047093}
   m_Father: {fileID: 1344348200}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 1, y: 1}
+  m_AnchoredPosition: {x: -961.9, y: -492.65}
+  m_SizeDelta: {x: -1820, y: -884}
+  m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1 &37928478
 GameObject:
   m_ObjectHideFlags: 0
@@ -899,21 +903,25 @@ MonoBehaviour:
           m_Image: {fileID: 2800000, guid: 68e5bb6e60bebc046b26d3c3100a523b, type: 3}
           m_Tooltip: 
           m_TextWithWhitespace: "Freeform\u200B"
---- !u!4 &100047093
-Transform:
+--- !u!224 &100047093
+RectTransform:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 100047091}
-  serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0.25, y: -0.79, z: 0}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 12.23, y: 12.23, z: 12.23}
-  m_ConstrainProportionsScale: 1
+  m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 30516139}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: 0.25002414, y: -0.79015124}
+  m_SizeDelta: {x: 100, y: 100}
+  m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1 &102109586
 GameObject:
   m_ObjectHideFlags: 0
@@ -8075,7 +8083,7 @@ Transform:
   m_GameObject: {fileID: 360135912}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: -0.9318074, w: 0.3629532}
-  m_LocalPosition: {x: 1.1103138, y: 0.57095855, z: 0}
+  m_LocalPosition: {x: 0.841032, y: 0.54403067, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -16955,14 +16963,13 @@ MonoBehaviour:
           m_Image: {fileID: 2800000, guid: 68e5bb6e60bebc046b26d3c3100a523b, type: 3}
           m_Tooltip: 
           m_TextWithWhitespace: "Freeform\u200B"
---- !u!4 &612510552
-Transform:
+--- !u!224 &612510552
+RectTransform:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 612510549}
-  serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
@@ -16970,6 +16977,11 @@ Transform:
   m_Children: []
   m_Father: {fileID: 30516139}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: -0.00031661987, y: -0.00013192494}
+  m_SizeDelta: {x: 100, y: 100}
+  m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1 &616438256
 GameObject:
   m_ObjectHideFlags: 0
@@ -17180,14 +17192,13 @@ MonoBehaviour:
           m_Image: {fileID: 2800000, guid: 68e5bb6e60bebc046b26d3c3100a523b, type: 3}
           m_Tooltip: 
           m_TextWithWhitespace: "Freeform\u200B"
---- !u!4 &619394802
-Transform:
+--- !u!224 &619394802
+RectTransform:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 619394800}
-  serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
@@ -17195,6 +17206,11 @@ Transform:
   m_Children: []
   m_Father: {fileID: 30516139}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: -0.00031661987, y: -0.00013192494}
+  m_SizeDelta: {x: 100, y: 100}
+  m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1 &623327952
 GameObject:
   m_ObjectHideFlags: 0
@@ -27814,7 +27830,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Button
   m_Navigation:
-    m_Mode: 3
+    m_Mode: 0
     m_WrapAround: 0
     m_SelectOnUp: {fileID: 0}
     m_SelectOnDown: {fileID: 0}
@@ -34716,7 +34732,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Button
   m_Navigation:
-    m_Mode: 3
+    m_Mode: 0
     m_WrapAround: 0
     m_SelectOnUp: {fileID: 0}
     m_SelectOnDown: {fileID: 0}
@@ -34947,7 +34963,7 @@ Transform:
   m_GameObject: {fileID: 827767933}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: -0.6236117, w: 0.7817343}
-  m_LocalPosition: {x: -1.9513206, y: 0.6082186, z: 0}
+  m_LocalPosition: {x: -1.7897515, y: 0.5812907, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -40368,7 +40384,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Button
   m_Navigation:
-    m_Mode: 3
+    m_Mode: 0
     m_WrapAround: 0
     m_SelectOnUp: {fileID: 0}
     m_SelectOnDown: {fileID: 0}
@@ -51405,7 +51421,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Button
   m_Navigation:
-    m_Mode: 3
+    m_Mode: 0
     m_WrapAround: 0
     m_SelectOnUp: {fileID: 0}
     m_SelectOnDown: {fileID: 0}
@@ -51549,7 +51565,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Button
   m_Navigation:
-    m_Mode: 3
+    m_Mode: 0
     m_WrapAround: 0
     m_SelectOnUp: {fileID: 0}
     m_SelectOnDown: {fileID: 0}
@@ -51605,7 +51621,7 @@ Transform:
   m_GameObject: {fileID: 974653634}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: -0.99152285, w: 0.12993267}
-  m_LocalPosition: {x: -0.2470532, y: -1.6832322, z: 0}
+  m_LocalPosition: {x: -0.24705315, y: -1.5485911, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -51916,7 +51932,7 @@ Transform:
   m_GameObject: {fileID: 1081843065}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 1.5492, y: -0.4387, z: 0}
+  m_LocalPosition: {x: 1.5492, y: -0.4387, z: 16.47}
   m_LocalScale: {x: 1.2377177, y: 1.2377177, z: 1.2377177}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -52317,7 +52333,7 @@ Transform:
   m_GameObject: {fileID: 1187588525}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0.29856738, w: 0.95438856}
-  m_LocalPosition: {x: 0.35549313, y: -1.4066702, z: 0}
+  m_LocalPosition: {x: 0.2477808, y: -1.3258858, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -52496,7 +52512,7 @@ Transform:
   m_GameObject: {fileID: 1218806800}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0.0078105927, w: 0.99996954}
-  m_LocalPosition: {x: -0.15777084, y: 1.0377495, z: 0}
+  m_LocalPosition: {x: -0.15777084, y: 1.03775, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -52965,7 +52981,7 @@ Transform:
   m_GameObject: {fileID: 1298308050}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: -0.30417484, w: 0.9526163}
-  m_LocalPosition: {x: -2.6486907, y: -1.5425378, z: 0}
+  m_LocalPosition: {x: -2.4467297, y: -1.4886813, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -59461,7 +59477,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Button
   m_Navigation:
-    m_Mode: 3
+    m_Mode: 0
     m_WrapAround: 0
     m_SelectOnUp: {fileID: 0}
     m_SelectOnDown: {fileID: 0}
@@ -61282,7 +61298,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Button
   m_Navigation:
-    m_Mode: 3
+    m_Mode: 0
     m_WrapAround: 0
     m_SelectOnUp: {fileID: 0}
     m_SelectOnDown: {fileID: 0}
@@ -69817,7 +69833,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Button
   m_Navigation:
-    m_Mode: 3
+    m_Mode: 0
     m_WrapAround: 0
     m_SelectOnUp: {fileID: 0}
     m_SelectOnDown: {fileID: 0}
@@ -70276,7 +70292,7 @@ Transform:
   m_GameObject: {fileID: 1867741340}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: -0.9870875, w: 0.16018225}
-  m_LocalPosition: {x: 1.7443627, y: 1.552225, z: 0}
+  m_LocalPosition: {x: 1.744363, y: 1.552225, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -75891,7 +75907,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Button
   m_Navigation:
-    m_Mode: 3
+    m_Mode: 0
     m_WrapAround: 0
     m_SelectOnUp: {fileID: 0}
     m_SelectOnDown: {fileID: 0}
@@ -80760,7 +80776,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Button
   m_Navigation:
-    m_Mode: 3
+    m_Mode: 0
     m_WrapAround: 0
     m_SelectOnUp: {fileID: 0}
     m_SelectOnDown: {fileID: 0}
@@ -88785,7 +88801,7 @@ Transform:
   m_GameObject: {fileID: 2144229878}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: -0.99937934, w: 0.035228193}
-  m_LocalPosition: {x: 0.5668433, y: 2.1258879, z: 0}
+  m_LocalPosition: {x: 0.5533793, y: 1.9643188, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
