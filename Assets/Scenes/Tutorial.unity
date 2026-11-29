@@ -4119,53 +4119,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e2e7688a107064222a321709d0176c36, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AudioManager
-  sounds:
-  - clip: {fileID: 8300000, guid: 1a16b069ac03db04094fe1a89d89d990, type: 3}
-    loop: 0
-    volume: 1
-    source: {fileID: 0}
-    type: 2
-  - clip: {fileID: 8300000, guid: 3d26f3b18321e9640bfb0a0cb5ff44e8, type: 3}
-    loop: 0
-    volume: 1
-    source: {fileID: 0}
-    type: 1
-  - clip: {fileID: 8300000, guid: e2e3d099b1c4c414ea43fe5c3dd42f1f, type: 3}
-    loop: 0
-    volume: 1
-    source: {fileID: 0}
-    type: 0
-  - clip: {fileID: 8300000, guid: dc910dc956afa4b4baa2dadd7a6c7f9e, type: 3}
-    loop: 0
-    volume: 0.2
-    source: {fileID: 0}
-    type: 4
-  themes:
-  - clip: {fileID: 8300000, guid: 991208987bacb411d9f65f6dce4e3b7a, type: 3}
-    loop: 1
-    volume: 1
-    source: {fileID: 0}
-    type: 0
-  - clip: {fileID: 8300000, guid: 6fc362d41828c4fe2bd298e291fde124, type: 3}
-    loop: 1
-    volume: 1
-    source: {fileID: 0}
-    type: 1
-  - clip: {fileID: 8300000, guid: 991208987bacb411d9f65f6dce4e3b7a, type: 3}
-    loop: 1
-    volume: 1
-    source: {fileID: 0}
-    type: 2
-  - clip: {fileID: 8300000, guid: b10f0631c1d1d42a38e4c30c20df78ed, type: 3}
-    loop: 1
-    volume: 1
-    source: {fileID: 0}
-    type: 3
-  - clip: {fileID: 8300000, guid: 582ae0d6575e04121aef0c019897316f, type: 3}
-    loop: 1
-    volume: 1
-    source: {fileID: 0}
-    type: 4
+  audioBucket: {fileID: 11400000, guid: adddfb1c72bf54a73952a7e6df1511df, type: 2}
+  musicBucket: {fileID: 11400000, guid: 637df76aa185b44efa70786a8cdca723, type: 2}
   themeSource: {fileID: 1246038225}
   nextThemeSource: {fileID: 2104410089}
   audioMixer: {fileID: 24100000, guid: 2437c702f2edc4b38ac847e273e405d4, type: 2}

@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ba0a5aae2aa064e53b4b549f8e8a8626, type: 3}
+  m_Name: Music
+  m_EditorClassIdentifier: Assembly-CSharp::MusicBucket
+  themes:
+  - clip: {fileID: 8300000, guid: 991208987bacb411d9f65f6dce4e3b7a, type: 3}
+    loop: 1
+    volume: 1
+    source: {fileID: 0}
+    type: 0
+  - clip: {fileID: 8300000, guid: 6fc362d41828c4fe2bd298e291fde124, type: 3}
+    loop: 0
+    volume: 1
+    source: {fileID: 0}
+    type: 1
+  - clip: {fileID: 8300000, guid: 4f08d6a00fc084a108cc4d7417f69156, type: 3}
+    loop: 0
+    volume: 1
+    source: {fileID: 0}
+    type: 2
+  - clip: {fileID: 8300000, guid: b10f0631c1d1d42a38e4c30c20df78ed, type: 3}
+    loop: 0
+    volume: 1
+    source: {fileID: 0}
+    type: 3
+  - clip: {fileID: 8300000, guid: 582ae0d6575e04121aef0c019897316f, type: 3}
+    loop: 0
+    volume: 1
+    source: {fileID: 0}
+    type: 4

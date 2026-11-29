@@ -3,8 +3,9 @@ using UnityEngine;
 using UnityEngine.SceneManagement;
 using System.Collections;
 using UnityEngine.InputSystem;
-using System.Security.Cryptography;
-using NUnit.Framework;
+
+using MusicType = MusicBucket.MusicType;
+using SoundType = SFXBucket.SoundType;
 
 public class LevelManager : MonoBehaviour
 {
@@ -64,27 +65,27 @@ public class LevelManager : MonoBehaviour
         // MUSIC
         string sceneName = SceneManager.GetActiveScene().name;
 
-        AudioManager.MusicType theme = AudioManager.MusicType.baseTheme;
+        MusicType theme = MusicType.baseTheme;
 
         switch (sceneName)
         {
             case "Tutorial":
-                theme = AudioManager.MusicType.tutorial;
+                theme = MusicType.tutorial;
                 currScene = 1;
                 nextScene = 2;
                 break;
             case "Bargaining":
-                theme = AudioManager.MusicType.breakfast;
+                theme = MusicType.breakfast;
                 currScene = 2;
                 nextScene = 3;
                 break;
             case "Depression":
-                theme = AudioManager.MusicType.dinner;
+                theme = MusicType.dinner;
                 currScene = 3;
                 nextScene = 4;
                 break;
             case "Acceptance":
-                theme = AudioManager.MusicType.midnight;
+                theme = MusicType.midnight;
                 currScene = 4;
                 nextScene = -1;
                 break;
@@ -213,7 +214,7 @@ public class LevelManager : MonoBehaviour
             PlayerPrefs.SetInt("PrevLevel", currScene);
             PlayerPrefs.SetInt("CurrLevel", nextScene);
 
-            AudioManager.instance.SwitchTheme(AudioManager.MusicType.baseTheme);
+            AudioManager.instance.SwitchTheme(MusicType.baseTheme);
             SceneManager.LoadScene("Menu");
         }
     }
@@ -251,7 +252,7 @@ public class LevelManager : MonoBehaviour
 
         lose = false;
 
-        AudioManager.instance.SwitchTheme(AudioManager.MusicType.baseTheme);
+        AudioManager.instance.SwitchTheme(MusicType.baseTheme);
         SceneManager.LoadScene("Menu");
     }
 

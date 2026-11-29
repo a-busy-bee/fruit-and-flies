@@ -1,7 +1,10 @@
 using System.Collections;
 using UnityEngine;
+using UnityEngine.EventSystems;
 
-public class Mold : MonoBehaviour
+using SoundType = SFXBucket.SoundType;
+
+public class Mold : MonoBehaviour, IPointerClickHandler
 {
     [SerializeField] private Animator moldAnimator;
     [SerializeField] private bool debugForceEnableMold;
@@ -30,5 +33,10 @@ public class Mold : MonoBehaviour
     {
         yield return new WaitForSeconds(Random.Range(0f, 3f));
         moldAnimator.SetTrigger("Sprout");
+    }
+
+    public void OnPointerClick(PointerEventData pointerEventData)
+    {
+        AudioManager.instance.PlaySound(SoundType.mold, true);
     }
 }

@@ -3,7 +3,7 @@ using UnityEngine;
 [CreateAssetMenu(fileName = "Object_Info_Rottable", menuName = "Scriptable Objects/Object_Info_Rottable")]
 public class Object_Info_Rottable : Object_Info_Base
 {
-	public AudioManager.SoundType soundTypeRotted;
+	public SFXBucket.SoundType soundTypeRotted;
 
 	[Header("Health")]
 	public float maxHealth;

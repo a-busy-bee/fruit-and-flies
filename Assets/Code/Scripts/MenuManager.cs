@@ -3,6 +3,8 @@ using System.Collections;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 
+using MusicType = MusicBucket.MusicType;
+
 public class MenuManager : MonoBehaviour
 {
     [SerializeField] private Animator titlePageAnimator;
@@ -21,7 +23,7 @@ public class MenuManager : MonoBehaviour
         //     button.SetActive(false);
         // }
         
-        AudioManager.instance.SwitchTheme(AudioManager.MusicType.baseTheme);
+        AudioManager.instance.SwitchTheme(MusicType.baseTheme);
 
         StartCoroutine(WaitToFlip());
     }

@@ -5,6 +5,10 @@ using System;
 using System.Collections.Generic;
 using UnityEngine.SceneManagement;
 
+using MusicType = MusicBucket.MusicType;
+using SoundType = SFXBucket.SoundType;
+using System.Linq;
+
 [Serializable] public class SoundBase
 {
     public AudioClip clip;
@@ -12,46 +16,31 @@ using UnityEngine.SceneManagement;
     public bool loop;
 
     [Range(0f, 1f)]
-    public float volume;
+    public float volume = 1f;
 
     [HideInInspector]
     public AudioSource source;
 }
 [Serializable] public class Sound : SoundBase
 {
-    public AudioManager.SoundType type;
+    public SoundType type;
 }
 [Serializable] public class Music : SoundBase
 {
-    public AudioManager.MusicType type;
+    public MusicType type;
 }
 
 
 public class AudioManager : MonoBehaviour
 {
     public static AudioManager instance { get; private set; }
-
-    public enum MusicType
-    {
-        baseTheme,  // menu 
-        tutorial,   // summer i guess 
-        breakfast,  // 
-        dinner,     // trip hop
-        midnight    // winter midnight rough complete
-    }
-    public enum SoundType
-    {
-        appleCrunch,    // not rotted apple
-        appleSquish,    // rotted apple
-        plateTap,
-        eggYolkSquish,
-        eggYolkTap
-    }
-
-    [SerializeField] private Sound[] sounds;
+    
+    [SerializeField] private SFXBucket audioBucket;
+    [SerializeField] private MusicBucket musicBucket;
+    private Sound[] sounds;
+    private Music[] themes;
     private SoundBase currentSFX;
 
-    [SerializeField] private Music[] themes;
     [SerializeField] private AudioSource themeSource; // child obj
     [SerializeField] private AudioSource nextThemeSource; // child obj
     [SerializeField] private AudioMixer audioMixer;
@@ -69,6 +58,11 @@ public class AudioManager : MonoBehaviour
             instance = this;
         }
 
+        // bad bad bad don't concat arrays like this eugh
+        sounds = audioBucket.sounds.Concat(audioBucket.acceptance).ToArray().Concat(audioBucket.breakfast).ToArray();
+        sounds = sounds.Concat(audioBucket.depression).ToArray().Concat(audioBucket.tutorial).ToArray();
+        themes = musicBucket.themes;
+
         // SFX
         GameObject audioManagerObj = gameObject.transform.GetChild(0).gameObject;
         foreach (Sound s in sounds)
@@ -79,7 +73,6 @@ public class AudioManager : MonoBehaviour
             s.source.loop = s.loop;
             s.source.outputAudioMixerGroup = audioMixer.FindMatchingGroups("SFX")[0];
         }
-
     }
 
     private void Start()

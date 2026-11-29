@@ -101,6 +101,7 @@ public class Bug_Manager : MonoBehaviour, IPointerClickHandler
 
         isLanded = false;
         steeringController.RestoreSteeringBehaviors();
+        transform.rotation = Quaternion.identity;
 
         spriteRenderer.sprite = bugInfo.flyingSprite;
 
