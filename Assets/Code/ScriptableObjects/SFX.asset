@@ -12,4 +12,143 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 60150e07668a34dd5ac47bbbbc1a13c1, type: 3}
   m_Name: SFX
   m_EditorClassIdentifier: Assembly-CSharp::SFXBucket
-  sounds: []
+  acceptance:
+  - clip: {fileID: 0}
+    loop: 0
+    volume: 0
+    source: {fileID: 0}
+    type: 0
+  - clip: {fileID: 0}
+    loop: 0
+    volume: 0
+    source: {fileID: 0}
+    type: 0
+  - clip: {fileID: 0}
+    loop: 0
+    volume: 0
+    source: {fileID: 0}
+    type: 0
+  - clip: {fileID: 0}
+    loop: 0
+    volume: 0
+    source: {fileID: 0}
+    type: 0
+  - clip: {fileID: 0}
+    loop: 0
+    volume: 0
+    source: {fileID: 0}
+    type: 0
+  - clip: {fileID: 0}
+    loop: 0
+    volume: 0
+    source: {fileID: 0}
+    type: 0
+  breakfast:
+  - clip: {fileID: 0}
+    loop: 0
+    volume: 0
+    source: {fileID: 0}
+    type: 0
+  - clip: {fileID: 0}
+    loop: 0
+    volume: 0
+    source: {fileID: 0}
+    type: 0
+  - clip: {fileID: 0}
+    loop: 0
+    volume: 0
+    source: {fileID: 0}
+    type: 0
+  - clip: {fileID: 0}
+    loop: 0
+    volume: 0
+    source: {fileID: 0}
+    type: 0
+  - clip: {fileID: 0}
+    loop: 0
+    volume: 0
+    source: {fileID: 0}
+    type: 0
+  - clip: {fileID: 0}
+    loop: 0
+    volume: 0
+    source: {fileID: 0}
+    type: 0
+  - clip: {fileID: 0}
+    loop: 0
+    volume: 0
+    source: {fileID: 0}
+    type: 0
+  - clip: {fileID: 0}
+    loop: 0
+    volume: 0
+    source: {fileID: 0}
+    type: 0
+  depression:
+  - clip: {fileID: 0}
+    loop: 0
+    volume: 0
+    source: {fileID: 0}
+    type: 0
+  - clip: {fileID: 0}
+    loop: 0
+    volume: 0
+    source: {fileID: 0}
+    type: 0
+  - clip: {fileID: 0}
+    loop: 0
+    volume: 0
+    source: {fileID: 0}
+    type: 0
+  - clip: {fileID: 0}
+    loop: 0
+    volume: 0
+    source: {fileID: 0}
+    type: 0
+  - clip: {fileID: 0}
+    loop: 0
+    volume: 0
+    source: {fileID: 0}
+    type: 0
+  - clip: {fileID: 0}
+    loop: 0
+    volume: 0
+    source: {fileID: 0}
+    type: 0
+  tutorial:
+  - clip: {fileID: 0}
+    loop: 0
+    volume: 0
+    source: {fileID: 0}
+    type: 0
+  - clip: {fileID: 0}
+    loop: 0
+    volume: 0
+    source: {fileID: 0}
+    type: 0
+  - clip: {fileID: 0}
+    loop: 0
+    volume: 0
+    source: {fileID: 0}
+    type: 0
+  - clip: {fileID: 0}
+    loop: 0
+    volume: 0
+    source: {fileID: 0}
+    type: 0
+  - clip: {fileID: 0}
+    loop: 0
+    volume: 0
+    source: {fileID: 0}
+    type: 0
+  - clip: {fileID: 0}
+    loop: 0
+    volume: 0
+    source: {fileID: 0}
+    type: 0
+  sounds:
+  - clip: {fileID: 0}
+    loop: 0
+    volume: 0
+    source: {fileID: 0}
+    type: 0
