@@ -28,7 +28,6 @@ public class Bug_Manager : MonoBehaviour, IPointerClickHandler
 	public void OnPointerClick(PointerEventData data)
     {
         // death
-
         if (!isDead)
         {
             StartCoroutine(DoDeathSequence());
@@ -38,17 +37,23 @@ public class Bug_Manager : MonoBehaviour, IPointerClickHandler
     private IEnumerator DoDeathSequence()
     {
         isDead = true; 
+        steeringController.PauseSteeringBehaviors();
+        
         Rigidbody2D rb = gameObject.AddComponent<Rigidbody2D>();
         GetComponent<CircleCollider2D>().enabled = false;
         if (animator != null) { animator.SetTrigger("Die"); }
 
         // freeze position here
+        rb.linearVelocity = Vector3.zero;
+        rb.angularVelocity = 0f;
         rb.bodyType = RigidbodyType2D.Static;
 
         yield return new WaitForSeconds(0.32f);
 
         // unfreeze position
         rb.bodyType = RigidbodyType2D.Dynamic;
+        rb.linearVelocity = Vector3.zero;
+        rb.angularVelocity = 0f;
 
         rb.mass = 2f;
         LevelManager.instance.KillFly();
@@ -58,6 +63,8 @@ public class Bug_Manager : MonoBehaviour, IPointerClickHandler
 
     public void CheckFlipSprite(Vector3 velocity)
     {
+        if (isDead) return; 
+
         if (spriteRenderer.flipX && velocity.x > 0)
         {
             spriteRenderer.flipX = false;
@@ -71,6 +78,8 @@ public class Bug_Manager : MonoBehaviour, IPointerClickHandler
 
     public void Land()
     {
+        if (isDead) return; 
+
         if (!isLanded && landedController != null)
         {
             // update sprite
@@ -88,6 +97,8 @@ public class Bug_Manager : MonoBehaviour, IPointerClickHandler
 
     public void Fly()
     {
+        if (isDead) return; 
+
         isLanded = false;
         steeringController.RestoreSteeringBehaviors();
 
