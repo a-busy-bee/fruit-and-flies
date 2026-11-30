@@ -186,6 +186,7 @@ public class LevelManager : MonoBehaviour
 
         if (globalRotState <= LOSE_THRESHOLD)
         {
+            Debug.Log("LOSE");
             FadeToBlack(true);
         }
     }

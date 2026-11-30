@@ -34,9 +34,6 @@ using System.Linq;
 public class AudioManager : MonoBehaviour
 {
     public static AudioManager instance { get; private set; }
-    
-    [SerializeField] private SFXBucket audioBucket;
-    [SerializeField] private MusicBucket musicBucket;
     private Sound[] sounds;
     private Music[] themes;
     private SoundBase currentSFX;
@@ -57,10 +54,16 @@ public class AudioManager : MonoBehaviour
             DontDestroyOnLoad(gameObject);
             instance = this;
         }
+    }
+
+    private void Start()
+    {
+        SFXBucket sFXBucket = Resources.Load<SFXBucket>("SFX");
+        MusicBucket musicBucket = Resources.Load<MusicBucket>("Music");
 
         // bad bad bad don't concat arrays like this eugh
-        sounds = audioBucket.sounds.Concat(audioBucket.acceptance).ToArray().Concat(audioBucket.breakfast).ToArray();
-        sounds = sounds.Concat(audioBucket.depression).ToArray().Concat(audioBucket.tutorial).ToArray();
+        sounds = sFXBucket.sounds.Concat(sFXBucket.acceptance).ToArray().Concat(sFXBucket.breakfast).ToArray();
+        sounds = sounds.Concat(sFXBucket.depression).ToArray().Concat(sFXBucket.tutorial).ToArray();
         themes = musicBucket.themes;
 
         // SFX
@@ -73,10 +76,7 @@ public class AudioManager : MonoBehaviour
             s.source.loop = s.loop;
             s.source.outputAudioMixerGroup = audioMixer.FindMatchingGroups("SFX")[0];
         }
-    }
 
-    private void Start()
-    {
         SetTheme(MusicType.baseTheme);
     }
 
@@ -167,6 +167,13 @@ public class AudioManager : MonoBehaviour
 
     public void SwitchTheme(MusicType name)
     {
+        StartCoroutine(SwitchThemeHelper(name, themes == null));
+    }
+
+    private IEnumerator SwitchThemeHelper(MusicType name, bool assetNotLoaded)
+    {
+        if (assetNotLoaded) yield return null; 
+
         MusicType nextName = name;
         Music theme = Array.Find(themes, theme => theme.type == nextName);
 
@@ -228,6 +235,7 @@ public class AudioManager : MonoBehaviour
     {
         yield return new WaitForSeconds(themeSource.clip.length - 2);
 
+        Debug.Log("WIN");
         LevelManager.instance.FadeToBlack(false);
     }
 
